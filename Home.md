@@ -1,17 +1,18 @@
-### # How to set proxy for maven in setting.xml?
+# How to set proxy for maven in setting.xml?
 
 ***
 
-Hi Reader...
-This tutorial is help to change the proxy for maven. 
+## Hi Reader...
+## This tutorial is help to change the proxy for maven. 
 
-## steps:
+## Steps:
 
-1.go to "C:\Users\<user>\.m2" location
+1.Go to `C:\Users\<user>\.m2` location
 
-2.create 'setting.xml' file above mensioned location.
+2.Create 'setting.xml' file above mensioned location.
+`C:\Users\<user>\.m2\setting.xml`
 
-3.`<proxies>
+3.<proxies>
 
     <proxy>
 
@@ -33,9 +34,12 @@ This tutorial is help to change the proxy for maven.
 
     </proxy>
     
-  </proxies>`
-`4.`change "hostname" and "port number" according to your need....
+  </proxies>
 
-5.save it. 
+4.Change "hostname" and "port number" according to your need....
 
-Then your proxy will work...enjoy...
+
+5.Save it. 
+
+
+# Then your proxy will work...enjoy...
